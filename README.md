@@ -1,5 +1,5 @@
 
-# BoolE: Exact Symbolic Reasoning via Boolean Equality Saturation (DAC'25)
+# BoolE: Exact Symbolic Reasoning via Boolean Equality Saturation (DAC'25; Best Paper Finalist)
 
 [![arXiv](https://img.shields.io/badge/arXiv-2504.05577-b31b1b.svg)](https://arxiv.org/abs/2504.05577)
 
